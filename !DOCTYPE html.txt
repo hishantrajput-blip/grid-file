@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hishant Rajput | Resume</title>
+
+    <style>
+        /* ---------------- GRID LAYOUT ---------------- */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-auto-rows: auto;
+            gap: 10px;
+            color: white;
+        }
+
+        /* ---------------- BOX BASIC ---------------- */
+        .box {
+            border: 1px solid white;
+            background-color: #0b1f34;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* ------------ HEADER SECTION ------------- */
+        .logo {
+            grid-column: 1/2;
+            padding: 15px;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        /* MENU */
+        .menu {
+            grid-column: 2/4;
+            background: #d64242;
+        }
+
+        .menu ul {
+            display: flex;
+            justify-content: flex-end;
+            gap: 30px;
+            padding: 0 40px;
+            list-style: none;
+        }
+
+        .menu ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* ---------------- HERO SECTION ---------------- */
+        .hero {
+            grid-column: 1/4;
+            height: 350px;
+            background-image: url("https://images.unsplash.com/photo-1510511459019-5dda7724fd87");
+            background-size: cover;
+            background-position: center;
+            flex-direction: column;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            text-shadow: 1px 1px 4px black;
+        }
+
+        .hero p {
+            font-size: 20px;
+        }
+
+        /* ---------------- MAIN CONTENT ---------------- */
+        .about {
+            grid-column: 1/3;
+            padding: 40px;
+            background: #0f2135;
+        }
+
+        .image {
+            grid-column: 3/4;
+            background-image: url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+        }
+
+        .offer {
+            grid-column: 1/2;
+            padding: 40px;
+        }
+
+        .contact {
+            grid-column: 2/4;
+            padding: 40px;
+        }
+
+        /* ---------------- TABLET VIEW ---------------- */
+        @media (max-width: 992px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .logo, .menu, .hero, .about, .image {
+                grid-column: 1/3;
+            }
+
+            .offer { grid-column: 1/2; }
+            .contact { grid-column: 2/3; }
+        }
+
+        /* ---------------- MOBILE VIEW ---------------- */
+        @media (max-width: 500px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .logo, .menu, .hero, .about, .image, .offer, .contact {
+                grid-column: 1/2;
+            }
+
+            .menu ul {
+                flex-direction: column;
+            }
+
+            .hero {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="grid">
+
+    <!-- LOGO -->
+    <div class="box logo">HISHANT RAJPUT</div>
+
+    <!-- MENU -->
+    <div class="box menu">
+        <ul>
+            <li><a href="#">Summary</a></li>
+            <li><a href="#">Skills</a></li>
+            <li><a href="#">Experience</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- HERO -->
+    <div class="box hero">
+        <h1>Cybersecurity Enthusiast</h1>
+        <p>IT Graduate | Ethical Hacking | Networking</p>
+    </div>
+
+    <!-- ABOUT / SUMMARY -->
+    <div class="box about">
+        <p>
+            Cybersecurity enthusiast and IT graduate with expertise in CEH, Linux,
+            bug bounty, computer networking, and ethical hacking.
+            Skilled in identifying vulnerabilities, strengthening systems,
+            and applying security solutions to real-world challenges.
+        </p>
+        <p><strong>Location:</strong> Bhiwadi, Haryana, India</p>
+    </div>
+
+    <!-- IMAGE -->
+    <div class="box image"></div>
+
+    <!-- SKILLS -->
+    <div class="box offer">
+        <h3>Technical Skills</h3>
+        <p>
+            <strong>Languages:</strong> Java, Python <br><br>
+            <strong>Practices:</strong> Cyber Security, Computer Networking <br><br>
+            <strong>Tools:</strong> Burp Suite, Linux, Wireshark
+        </p>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="box contact">
+        <h3>Contact & Education</h3>
+        <p>
+            📧 hishantrajput@gmail.com <br>
+            📞 +91-9511576455 <br><br>
+
+            <strong>Education:</strong><br>
+            MCA – KR Mangalam University (2025–2027) <br>
+            BCA – Starex University (2021–2024)
+        </p>
+    </div>
+
+</div>
+
+</body>
+</html>
